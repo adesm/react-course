@@ -1,0 +1,26 @@
+.chat-right {
+  display: flex;
+  justify-content: end;
+  align-items: start;
+}
+
+.chat-left {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+}
+
+.chat-message {
+  padding: 15px 20px;
+  background-color: rgb(238, 238, 238);
+  border-radius: 10px;
+  margin-right: 8px;
+  margin-left: 8px;
+  margin-bottom: 20px;
+  max-width: 300px;
+}
+.chat-ava {
+  width: 40px;
+  /* border-radius: 50%; */
+  background-color: black;
+}
